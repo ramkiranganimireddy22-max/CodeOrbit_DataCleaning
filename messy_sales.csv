@@ -1,0 +1,13 @@
+Order ID,Customer Name,City,Order Date,Product,Quantity,Price
+101,ravi kumar,chennai,2026-01-05,Laptop,1,45000
+102,  Priya Sharma ,HYDERABAD,06/01/2026,Mouse,2,500
+103,Arjun Reddy,Bangalore,2026-01-07,Keyboard,,1200
+104,sneha,hyderabad ,08/01/2026,Monitor,1,9000
+102,  Priya Sharma ,HYDERABAD,06/01/2026,Mouse,2,500
+105,,Chennai,2026-01-10,Laptop,1,45000
+106,Kiran Rao,bangalore,11/01/2026,Mouse,3,
+107,Divya,,2026-01-12,Keyboard,2,1200
+108,rahul verma,Chennai,13/01/2026,monitor,1,9000
+109,Anjali,Hyderabad,2026-01-14,LAPTOP,1,45000
+104,sneha,hyderabad ,08/01/2026,Monitor,1,9000
+110,Vikram,Bangalore,,Mouse,4,500
